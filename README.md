@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nitin1chandani/problem-solving/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/nitin1chandani/problem-solving/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/nitin1chandani/problem-solving/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/nitin1chandani/problem-solving/tree/master/0078-subsets) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nitin1chandani/problem-solving/tree/master/0001-two-sum) |
 | [0208-implement-trie-prefix-tree](https://github.com/nitin1chandani/problem-solving/tree/master/0208-implement-trie-prefix-tree) |
 | [0380-insert-delete-getrandom-o1](https://github.com/nitin1chandani/problem-solving/tree/master/0380-insert-delete-getrandom-o1) |
 | [1386-cinema-seat-allocation](https://github.com/nitin1chandani/problem-solving/tree/master/1386-cinema-seat-allocation) |
