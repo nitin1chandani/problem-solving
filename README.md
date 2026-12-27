@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/nitin1chandani/problem-solving/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/nitin1chandani/problem-solving/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/nitin1chandani/problem-solving/tree/master/0078-subsets) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nitin1chandani/problem-solving/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0380-insert-delete-getrandom-o1](https://github.com/nitin1chandani/problem-solving/tree/master/0380-insert-delete-getrandom-o1) |
 | [0746-min-cost-climbing-stairs](https://github.com/nitin1chandani/problem-solving/tree/master/0746-min-cost-climbing-stairs) |
 | [1386-cinema-seat-allocation](https://github.com/nitin1chandani/problem-solving/tree/master/1386-cinema-seat-allocation) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/nitin1chandani/problem-solving/tree/master/0022-generate-parentheses) |
 | [0115-distinct-subsequences](https://github.com/nitin1chandani/problem-solving/tree/master/0115-distinct-subsequences) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nitin1chandani/problem-solving/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0746-min-cost-climbing-stairs](https://github.com/nitin1chandani/problem-solving/tree/master/0746-min-cost-climbing-stairs) |
 | [1563-stone-game-v](https://github.com/nitin1chandani/problem-solving/tree/master/1563-stone-game-v) |
 | [1872-stone-game-viii](https://github.com/nitin1chandani/problem-solving/tree/master/1872-stone-game-viii) |
